@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 };
 
 const SERVICE_NAME = "미니 방명록";
-const REPO = "github.com/r1nn-dev/guestbook-202304148";
+const GITHUB_URL = `github.com/${DEVELOPER.github}`;
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
@@ -29,13 +29,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
                 <EntryCount />
               </Suspense>
               <span className="hidden px-2 text-gray-500 sm:inline">
-                {DEVELOPER.name} · {DEVELOPER.studentId}
+                {DEVELOPER.name} · {DEVELOPER.github}
               </span>
             </div>
           </div>
           {/* 좁은 화면에서도 개발자 정보가 상단에 보이도록 한 줄 더 둔다. */}
           <p className="px-4 pb-2 text-xs text-gray-500 sm:hidden">
-            {DEVELOPER.name} · {DEVELOPER.studentId}
+            {DEVELOPER.name} · {DEVELOPER.github}
           </p>
         </header>
 
@@ -44,8 +44,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <footer className="border-t border-gray-200 bg-white">
           <div className="mx-auto max-w-3xl space-y-3 px-4 py-8 text-sm sm:px-6">
             <nav className="text-gray-700">
-              <a href={`https://${REPO}`} target="_blank" rel="noopener noreferrer" className="hover:text-brand">
-                GitHub 저장소
+              <a href={`https://${GITHUB_URL}`} target="_blank" rel="noopener noreferrer" className="hover:text-brand">
+                GitHub
               </a>
             </nav>
             <dl className="flex flex-wrap gap-x-5 gap-y-1 text-xs text-gray-500">
@@ -58,12 +58,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
                 <dd>{DEVELOPER.name}</dd>
               </div>
               <div className="flex gap-1">
-                <dt>학번 :</dt>
-                <dd>{DEVELOPER.studentId}</dd>
-              </div>
-              <div className="flex gap-1">
                 <dt>GitHub :</dt>
-                <dd>{REPO}</dd>
+                <dd>{GITHUB_URL}</dd>
               </div>
             </dl>
             <p className="flex items-center gap-2 text-xs text-gray-400">

@@ -1,4 +1,4 @@
 export const DEVELOPER = {
   name: "조하린",
-  studentId: "202304148",
+  github: "r1nn-dev",
 } as const;

@@ -3,8 +3,8 @@
 SDD(Spec-Driven Development) 방식으로 만든 미니 방명록 웹앱.  
 회원가입·로그인 없이 이름과 비밀번호만으로 글을 남기고, 본인 글을 수정·삭제할 수 있다.
 
-- **배포 URL**: https://guestbook-<학번>.vercel.app
-- **개발자**: 홍길동 · 20231234
+- **배포 URL**: https://<프로젝트명>.vercel.app
+- **개발자**: 조하린 · [r1nn-dev](https://github.com/r1nn-dev)
 
 ---
 
